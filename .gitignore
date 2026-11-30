@@ -1,2 +1,43 @@
+.vs/
+*.suo
+*.user
+*.ipch
+*.sdf
 
+[Bb]in/
+[Oo]bj/
+x64/
+x86/
+ARM64/
+Debug/
+Release/
+*.dll
+*.exe
+*.lib
+*.pdb
+*.obj
+*.ilk
+*.exp
+*.xbf
+
+*.g.h
+*.g.cpp
+XamlTypeInfo.g.
+
+packages/
+AppPackages/
+*.appx
+*.msix
 D:\vs community\MuckSoft\MuckSoft\.vs\MuckSoft\v17
+MuckSoftUI/pch.cpp
+MuckSoftUI/pch.h
+/MuckSoftUI/Assets
+/MuckSoftUI/Generated Files
+MuckSoftUI/MainWindow.idl
+MuckSoftUI/app.manifest
+MuckSoftUI/Package.appxmanifest
+MuckSoftUI/packages.config
+MuckSoftUI/App.xaml.h
+MuckSoftUI/App.xaml.cpp
+MuckSoftUI/App.xaml
+MuckSoftUI/readme.txt

@@ -1,2 +1,64 @@
-# MuckSoft
-cheat for muck game
+<div align="center">
+
+<img src="docs/logo.png" width="100" alt="logo"/>
+
+MuckSoft
+
+App For Change Values in Game "Muck"
+
+!GitHub release
+!License
+!Build
+
+[Documentation](docs/documeentation.txt) · [Report Bug](../../issues) · [Request Function](../../issues)
+
+</div>
+
+---
+
+✨ Features
+🚀 Fast
+🎨 Modern UI in WinUI 3
+
+📸 Screenshots
+<div align="center">
+<img src="docs/mainwindow.png" width="600" alt="Main Window"/>
+</div>
+
+💾 Download
+Requierements
+Windows 10 1809+ / Windows 11
+
+Build
+git clone https://github.com/nn0th1ng/MuckSoft.git
+cd repo
+# open MuckSoft.sln in Visual Studio and Build
+
+
+💻 Using
+open Muck;
+open App;
+enter you health from Muck in textbox;
+click "Next";
+change health in Muck and enter in textbox;
+click "Next";
+change health in Muck and enter in textbox;
+click "Next";
+select value and change it !
+
+🤝 Contributing
+PR  are welcome!
+
+Fork  repos
+Create branch: git checkout -b feature/my-feature
+commit: git commit -m "feat: add my feature"
+push: git push origin feature/my-feature
+open Pull Request
+
+📄 License
+license: MIT. [LICENSE](LICENSE).
+
+---
+
+<div align="center">
+</div>

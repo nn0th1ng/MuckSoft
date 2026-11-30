@@ -1,0 +1,9 @@
+1) open Muck;
+2) open MuckSoftUI;
+3) enter you health from Muck in textbox;
+4) click "Next";
+5) change health in Muck and enter in textbox;
+6) click "Next";
+7) change health in Muck and enter in textbox;
+8) click "Next";
+9) select value and change it !
