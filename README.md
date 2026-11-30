@@ -16,23 +16,23 @@ App For Change Values in Game "Muck"
 
 ---
 
-##✨ Features:
+## ✨ Features:
 
 -🚀 Fast
 
 -🎨 Modern UI in WinUI 3 <br><br><br>
 
-##📸 Screenshots
+## 📸 Screenshots
 <div align="center">
 <img src="docs/mainwindow.png" width="600" alt="Main Window"/>
 </div>
 
-##💾Requierements
+## 💾Requierements
 
 Windows 10 1809+ / Windows 11<br><br><br>
 
 
-##📼Build
+## 📼Build
 
 git clone https://github.com/nn0th1ng/MuckSoft.git
 
@@ -41,7 +41,7 @@ cd repo
 # open MuckSoft.sln in Visual Studio and Build
 
 
-##💻 Using
+## 💻 Using
 
 open Muck;
 
@@ -61,7 +61,7 @@ click "Next";
 
 select value and change it !<br><br><br>
 
-##🤝 Contributing
+## 🤝 Contributing
 
 PR  are welcome!
 
@@ -75,7 +75,7 @@ push: git push origin feature/my-feature
 
 open Pull Request<br><br><br>
 
-##📄 License
+## 📄 License
 
 license: MIT. [LICENSE](LICENSE).
 
